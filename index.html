@@ -1,0 +1,1020 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Cute C Bandri ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#fff0f5;
+  color:#a52b60;
+  overflow-x:hidden;
+}
+
+section{
+  min-height:100vh;
+  padding:65px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  text-align:center;
+  position:relative;
+}
+
+.hidden{
+  display:none !important;
+}
+
+h1,h2,.script{
+  font-family:'Dancing Script',cursive;
+}
+
+h1{
+  font-size:clamp(48px,10vw,85px);
+}
+
+h2{
+  font-size:40px;
+  margin-bottom:18px;
+}
+
+p{
+  line-height:1.9;
+}
+
+button{
+  border:none;
+  padding:15px 28px;
+  border-radius:40px;
+  background:linear-gradient(135deg,#ff5c9b,#df3478);
+  color:white;
+  font-family:inherit;
+  font-size:15px;
+  font-weight:600;
+  cursor:pointer;
+  box-shadow:0 7px 22px #e0448350;
+  transition:.3s;
+}
+
+button:hover{
+  transform:scale(1.06);
+}
+
+/* WELCOME PAGE */
+
+#home{
+  background:
+    radial-gradient(circle at 20% 20%,#fff 0 2px,transparent 3px),
+    linear-gradient(140deg,#ffcadc,#ff9fbe,#ffe6ef);
+}
+
+.small{
+  letter-spacing:2px;
+  font-size:12px;
+}
+
+#home h1{
+  color:#c52d6c;
+  margin:25px 0;
+  text-shadow:2px 5px 15px #fff;
+}
+
+#home h2{
+  color:#b62e69;
+}
+
+.heart-btn{
+  font-size:95px;
+  background:none;
+  box-shadow:none;
+  padding:10px;
+  animation:pulse 1.3s infinite;
+}
+
+@keyframes pulse{
+  50%{transform:scale(1.2)}
+}
+
+.bow{
+  font-size:55px;
+  margin:15px;
+}
+
+/* COUNTDOWN PAGE */
+
+#countdown{
+  background:linear-gradient(145deg,#fff0f5,#ffc1d7);
+}
+
+.timer{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+  width:100%;
+  max-width:650px;
+  margin:35px auto;
+}
+
+.time{
+  background:#ffffffd9;
+  padding:22px 5px;
+  border-radius:20px;
+  box-shadow:0 8px 20px #c52d6c20;
+  border:1px solid white;
+}
+
+.time strong{
+  display:block;
+  font-size:clamp(25px,6vw,43px);
+  color:#e04483;
+}
+
+.time span{
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+.date{
+  background:white;
+  padding:12px 22px;
+  border-radius:30px;
+  margin-top:15px;
+}
+
+/* WISH PAGE */
+
+#wish{
+  background:linear-gradient(140deg,#ffb4ce,#ffdfeb,#fff1f6);
+}
+
+.wish-card{
+  max-width:680px;
+  width:100%;
+  padding:35px 25px;
+  background:#ffffffdf;
+  border:2px solid white;
+  border-radius:30px;
+  box-shadow:0 15px 40px #c52d6c25;
+}
+
+.wish-card h1{
+  color:#e04483;
+}
+
+.wish-card .cake{
+  font-size:65px;
+  margin:20px;
+}
+
+.wish-text{
+  margin:25px 0;
+  font-size:15px;
+  line-height:2.1;
+  text-align:center;
+  color:#984365;
+}
+
+.wish-text strong{
+  color:#d6387a;
+}
+
+/* MEMORIES */
+
+#memories{
+  background:#fff4f7;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+  width:100%;
+  max-width:750px;
+}
+
+.photo{
+  background:white;
+  padding:9px 9px 17px;
+  border-radius:15px;
+  box-shadow:0 7px 22px #d74d8320;
+  transform:rotate(-1deg);
+  transition:.3s;
+}
+
+.photo:hover{
+  transform:rotate(0) scale(1.03);
+}
+
+.photo:nth-child(even){
+  transform:rotate(2deg);
+}
+
+.photo img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:10px;
+  background:#ffd5e4;
+}
+
+.photo p{
+  font-family:'Dancing Script',cursive;
+  font-size:23px;
+  margin-top:9px;
+}
+
+/* REASONS */
+
+#reasons{
+  background:linear-gradient(145deg,#ffe0eb,#fff5f8);
+}
+
+.reasons{
+  width:100%;
+  max-width:600px;
+  display:grid;
+  gap:14px;
+}
+
+.reason{
+  background:white;
+  border-radius:18px;
+  padding:20px;
+  text-align:left;
+  box-shadow:0 5px 18px #d74d831c;
+  font-size:16px;
+  transition:.3s;
+}
+
+.reason:hover{
+  transform:translateX(5px);
+}
+
+.reason span{
+  font-size:24px;
+  margin-right:12px;
+}
+
+/* FINAL MESSAGE */
+
+#final{
+  background:linear-gradient(135deg,#ffbfd5,#ffeaf1);
+}
+
+.final-card{
+  background:#ffffffd9;
+  padding:35px 25px;
+  border-radius:30px;
+  max-width:600px;
+  box-shadow:0 10px 35px #d74d8325;
+}
+
+.final-card h1{
+  color:#e04483;
+}
+
+/* FOOTER */
+
+footer{
+  padding:35px 15px;
+  background:#f9b2cd;
+  color:#923356;
+  text-align:center;
+}
+
+/* FLOATING HEARTS */
+
+.heart-float{
+  position:fixed;
+  bottom:-40px;
+  z-index:10;
+  pointer-events:none;
+  animation:float 7s linear forwards;
+}
+
+@keyframes float{
+  to{
+    transform:translateY(-110vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+/* FIREWORKS */
+
+#fireworks{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:100;
+  display:none;
+}
+
+@media(max-width:480px){
+
+  .gallery{
+    gap:10px;
+  }
+
+  .photo img{
+    height:145px;
+  }
+
+  .time{
+    padding:15px 3px;
+  }
+
+  .wish-card{
+    padding:25px 16px;
+  }
+
+  .timer{
+    gap:7px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1: STARTING PAGE -->
+
+<section id="home">
+
+  <p class="small">
+    ✨ A LITTLE SURPRISE FOR SOMEONE SPECIAL ✨
+  </p>
+
+  <div class="bow">🎀</div>
+
+  <h1>
+    For My Cute<br>
+    C Bandri 🐒❤️
+  </h1>
+
+  <h2>Birthday of My Love</h2>
+
+  <h1 style="font-size:48px">
+    21st Birthday 🎂
+  </h1>
+
+  <p>
+    Made with endless love, just for you. 💗
+  </p>
+
+  <br>
+
+  <button class="heart-btn" onclick="startJourney()">
+    ❤️
+  </button>
+
+  <p>Open My Heart</p>
+
+  <p style="font-size:12px;margin-top:15px">
+    Tap the heart to begin our little journey 🥹
+  </p>
+
+</section>
+
+
+<!-- PAGE 2: COUNTDOWN -->
+
+<section id="countdown" class="hidden">
+
+  <p>💗 EVERY SECOND IS SPECIAL 💗</p>
+
+  <h1>Maryam's Birthday</h1>
+
+  <h2>Our Countdown Begins! 🎀</h2>
+
+  <p>
+    Waiting for the most beautiful day of my life.
+  </p>
+
+  <div class="timer">
+
+    <div class="time">
+      <strong id="days">00</strong>
+      <span>DAYS</span>
+    </div>
+
+    <div class="time">
+      <strong id="hours">00</strong>
+      <span>HOURS</span>
+    </div>
+
+    <div class="time">
+      <strong id="minutes">00</strong>
+      <span>MINUTES</span>
+    </div>
+
+    <div class="time">
+      <strong id="seconds">00</strong>
+      <span>SECONDS</span>
+    </div>
+
+  </div>
+
+  <div class="date">
+    🎂 23 February 2027 🎂
+  </div>
+
+  <br><br>
+
+  <div style="font-size:50px">💌</div>
+
+  <h2>A Special Wish For You!</h2>
+
+  <p>
+    I have written something special for you, my love. ❤️
+  </p>
+
+  <br>
+
+  <button onclick="openWish()">
+    Open Your Birthday Wish 💗
+  </button>
+
+  <p style="font-size:12px;margin-top:15px">
+    Your surprise is always ready for you! 🥹
+  </p>
+
+</section>
+
+
+<!-- PAGE 3: BIRTHDAY WISH -->
+
+<section id="wish" class="hidden">
+
+  <div class="wish-card">
+
+    <p>🎀 TODAY IS ALL ABOUT YOU 🎀</p>
+
+    <h1>Happy 21st Birthday</h1>
+
+    <h1>Maryam ❤️</h1>
+
+    <div class="cake">
+      🎂💗🎉
+    </div>
+
+    <div class="wish-text">
+
+      <strong>My dearest Maryam,</strong> 🥹💗
+
+      <br><br>
+
+      You are such an amazing girl, and I love you so much.
+      You are my jaan, my happiness and my favourite
+      person in this whole world. ❤️
+
+      <br><br>
+
+      I have so much love for you, and I really want to
+      take this beautiful relationship all the way to
+      <strong>Nikah, InshaAllah. 🤲🏻💍</strong>
+
+      <br><br>
+
+      Whenever life gives me a choice, I will always
+      choose YOU. No matter what happens, my choice
+      will always be you. 🫶🏻❤️
+
+      <br><br>
+
+      And listen, you have so many nakhray 😂😂,
+      you are so stubborn sometimes 😭😂, but honestly,
+      you are the cutest girl ever! You are just too adorable. 🥹💕
+
+      <br><br>
+
+      Your smile makes me happy, your care means
+      everything to me, and the way you love me is
+      something I never want to lose. 🤌🏻❤️
+
+      <br><br>
+
+      I pray that Allah gives you endless happiness,
+      success, good health and everything your heart
+      wishes for. May all your dreams come true.
+      Ameen. 🤲🏻✨
+
+      <br><br>
+
+      Keep smiling, keep being the cute and crazy
+      girl you are. Never change, my C Bandri! 🐒😂💗
+
+      <br><br>
+
+      <strong>
+        I love you more than words can explain. ❤️
+      </strong>
+
+      <br><br>
+
+      Happy Birthday once again, my princess,
+      my jaan, my forever favourite girl! 👑🎀
+
+      <br><br>
+
+      <strong>
+        InshaAllah, one day we will celebrate all your
+        birthdays together, as husband and wife. 💍🥹
+      </strong>
+
+      <br><br>
+
+      <h2>Forever Yours ❤️</h2>
+
+    </div>
+
+    <button onclick="showFireworks()">
+      Celebrate Again 🎆
+    </button>
+
+  </div>
+
+</section>
+
+
+<!-- PAGE 4: MEMORIES -->
+
+<section id="memories" class="hidden">
+
+  <p>📸 OUR LITTLE WORLD</p>
+
+  <h1>Beautiful Memories</h1>
+
+  <p>
+    Every picture holds a little piece of happiness. ❤️
+  </p>
+
+  <br>
+
+  <div class="gallery">
+
+    <div class="photo">
+      <img src="photos/1.jpg" alt="Memory 1">
+      <p>My Favourite Memory 💗</p>
+    </div>
+
+    <div class="photo">
+      <img src="photos/2.jpg" alt="Memory 2">
+      <p>Your Beautiful Smile 🌸</p>
+    </div>
+
+    <div class="photo">
+      <img src="photos/3.jpg" alt="Memory 3">
+      <p>My Happiness ❤️</p>
+    </div>
+
+    <div class="photo">
+      <img src="photos/4.jpg" alt="Memory 4">
+      <p>Our Little Moments 🥹</p>
+    </div>
+
+    <div class="photo">
+      <img src="photos/5.jpg" alt="Memory 5">
+      <p>Always Special 💕</p>
+    </div>
+
+    <div class="photo">
+      <img src="photos/6.jpg" alt="Memory 6">
+      <p>My Favourite Person 🎀</p>
+    </div>
+
+    <div class="photo">
+      <img src="photos/7.jpg" alt="Memory 7">
+      <p>Precious Moments 💞</p>
+    </div>
+
+    <div class="photo">
+      <img src="photos/8.jpg" alt="Memory 8">
+      <p>Forever In My Heart ❤️</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PAGE 5: REASONS WHY I LOVE YOU -->
+
+<section id="reasons" class="hidden">
+
+  <p>💌 A LITTLE SECRET</p>
+
+  <h1>Reasons Why I Love You</h1>
+
+  <p>
+    There are a million reasons,
+    but these are some of my favourites. ❤️
+  </p>
+
+  <br>
+
+  <div class="reasons">
+
+    <div class="reason">
+      <span>🥹</span>
+      <strong>1. Masoomiyat</strong>
+    </div>
+
+    <div class="reason">
+      <span>💗</span>
+      <strong>2. Understanding</strong>
+    </div>
+
+    <div class="reason">
+      <span>🤌🏻</span>
+      <strong>3. The Way You Love Me</strong>
+    </div>
+
+    <div class="reason">
+      <span>🫶</span>
+      <strong>4. Caring</strong>
+    </div>
+
+  </div>
+
+  <br><br>
+
+  <h2>
+    You Are My Favourite Person, Maryam! ❤️
+  </h2>
+
+  <p>
+    Happy Birthday once again, meri C Bandri! 🐒💗
+  </p>
+
+  <br>
+
+  <button onclick="showPage('final')">
+    One Last Surprise 💝
+  </button>
+
+</section>
+
+
+<!-- PAGE 6: FINAL SURPRISE -->
+
+<section id="final" class="hidden">
+
+  <div class="final-card">
+
+    <div style="font-size:65px">💍❤️</div>
+
+    <h1>One Day, InshaAllah!</h1>
+
+    <h2>My Forever Person</h2>
+
+    <p>
+      From this beautiful little love story
+      to a lifetime together.
+
+      <br><br>
+
+      I pray that one day I get to call you
+      my wife and celebrate every birthday
+      right beside you. 🥹
+
+      <br><br>
+
+      Until then, always remember:
+
+      <br><br>
+
+      <strong>My choice will always be YOU. ❤️</strong>
+
+      <br><br>
+
+      InshaAllah, forever and always. 🤲🏻💗
+    </p>
+
+    <br>
+
+    <h2>Love You Maryam! 😭❤️</h2>
+
+    <div style="font-size:45px">🎂🎀🌸</div>
+
+  </div>
+
+</section>
+
+
+<footer id="footer" class="hidden">
+
+  Made with infinite love ❤️
+
+  <br>
+
+  Especially for my Maryam 🌸
+
+  <br>
+
+  23 February 2027 🎂
+
+</footer>
+
+
+<!-- FIREWORKS CANVAS -->
+
+<canvas id="fireworks"></canvas>
+
+
+<script>
+
+// BIRTHDAY DATE
+// 23 February 2027 - Local browser time
+
+const birthday = new Date(2027,1,23,0,0,0);
+
+let countdownTimer = null;
+
+
+// FLOATING HEARTS
+
+function floatingHeart(){
+
+  const h = document.createElement("div");
+
+  h.className = "heart-float";
+
+  h.innerHTML = ["💗","💕","❤️","🌸","💖"][
+    Math.floor(Math.random()*5)
+  ];
+
+  h.style.left = Math.random()*100+"vw";
+
+  h.style.fontSize =
+    (18+Math.random()*22)+"px";
+
+  h.style.animationDuration =
+    (5+Math.random()*4)+"s";
+
+  document.body.appendChild(h);
+
+  setTimeout(()=>h.remove(),9000);
+
+}
+
+setInterval(floatingHeart,700);
+
+
+// PAGE NAVIGATION
+
+function showPage(id){
+
+  document.querySelectorAll("body > section").forEach(s=>{
+    s.classList.add("hidden");
+  });
+
+  document.getElementById(id).classList.remove("hidden");
+
+  window.scrollTo({
+    top:0,
+    behavior:"smooth"
+  });
+
+}
+
+
+// START JOURNEY
+
+function startJourney(){
+
+  showPage("countdown");
+
+  updateCountdown();
+
+  if(countdownTimer){
+    clearInterval(countdownTimer);
+  }
+
+  countdownTimer=setInterval(updateCountdown,1000);
+
+}
+
+
+// COUNTDOWN
+
+function updateCountdown(){
+
+  const now = new Date();
+
+  const difference = birthday-now;
+
+  if(difference<=0){
+
+    document.getElementById("days").innerText="00";
+    document.getElementById("hours").innerText="00";
+    document.getElementById("minutes").innerText="00";
+    document.getElementById("seconds").innerText="00";
+
+    return;
+  }
+
+  const d=Math.floor(difference/86400000);
+
+  const h=Math.floor(
+    (difference%86400000)/3600000
+  );
+
+  const m=Math.floor(
+    (difference%3600000)/60000
+  );
+
+  const s=Math.floor(
+    (difference%60000)/1000
+  );
+
+  document.getElementById("days").innerText=d;
+
+  document.getElementById("hours").innerText=
+    String(h).padStart(2,"0");
+
+  document.getElementById("minutes").innerText=
+    String(m).padStart(2,"0");
+
+  document.getElementById("seconds").innerText=
+    String(s).padStart(2,"0");
+
+}
+
+
+// OPEN WISH - NO DATE LOCK
+
+function openWish(){
+
+  showPage("wish");
+
+  showFireworks();
+
+  setTimeout(()=>{
+
+    document.getElementById("memories")
+      .classList.remove("hidden");
+
+    document.getElementById("reasons")
+      .classList.remove("hidden");
+
+    document.getElementById("footer")
+      .classList.remove("hidden");
+
+  },1000);
+
+}
+
+
+// FIREWORKS
+
+let particles=[];
+
+let animation=null;
+
+function showFireworks(){
+
+  const canvas=document.getElementById("fireworks");
+
+  const ctx=canvas.getContext("2d");
+
+  canvas.style.display="block";
+
+  canvas.width=window.innerWidth;
+
+  canvas.height=window.innerHeight;
+
+  particles=[];
+
+  for(let i=0;i<10;i++){
+
+    const x=Math.random()*canvas.width;
+
+    const y=Math.random()*canvas.height*.65;
+
+    for(let j=0;j<55;j++){
+
+      const angle=Math.PI*2*j/55;
+
+      const speed=1+Math.random()*5;
+
+      particles.push({
+
+        x,y,
+
+        vx:Math.cos(angle)*speed,
+
+        vy:Math.sin(angle)*speed,
+
+        life:100,
+
+        color:[
+          "#ff3d91",
+          "#ffd166",
+          "#ffffff",
+          "#ff80ab",
+          "#e040fb"
+        ][Math.floor(Math.random()*5)]
+
+      });
+
+    }
+
+  }
+
+  if(animation){
+    cancelAnimationFrame(animation);
+  }
+
+  let frames=0;
+
+  function draw(){
+
+    ctx.clearRect(
+      0,0,canvas.width,canvas.height
+    );
+
+    particles.forEach(p=>{
+
+      p.x+=p.vx;
+
+      p.y+=p.vy;
+
+      p.vy+=.025;
+
+      p.life--;
+
+      ctx.globalAlpha=Math.max(0,p.life/100);
+
+      ctx.fillStyle=p.color;
+
+      ctx.beginPath();
+
+      ctx.arc(p.x,p.y,3,0,Math.PI*2);
+
+      ctx.fill();
+
+    });
+
+    ctx.globalAlpha=1;
+
+    particles=particles.filter(p=>p.life>0);
+
+    frames++;
+
+    if(particles.length>0 && frames<300){
+
+      animation=requestAnimationFrame(draw);
+
+    }else{
+
+      canvas.style.display="none";
+
+      cancelAnimationFrame(animation);
+
+      animation=null;
+
+    }
+
+  }
+
+  draw();
+
+}
+
+
+// RESIZE CANVAS
+
+window.addEventListener("resize",()=>{
+
+  const canvas=document.getElementById("fireworks");
+
+  if(canvas.style.display==="block"){
+
+    canvas.width=window.innerWidth;
+
+    canvas.height=window.innerHeight;
+
+  }
+
+});
+
+</script>
+
+</body>
+</html>
